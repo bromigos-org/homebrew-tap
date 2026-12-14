@@ -5,13 +5,13 @@
 class Mehshell < Formula
   desc "Fast, parallelized zsh prompt engine written in Go"
   homepage "https://bromigos.org"
-  version "0.2.7"
+  version "0.2.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/bromigos-org/mehshell/releases/download/v0.2.7/mehshell_darwin_amd64.tar.gz"
-      sha256 "449a082174aa28bfeef2ea55592584beef7273a6c22d8af4aaf18c14d663ba9c"
+      url "https://github.com/bromigos-org/mehshell/releases/download/v0.2.8/mehshell_darwin_amd64.tar.gz"
+      sha256 "e0562c36f2092d80780213a5c148002dfe5f3c16452368f3b57567c83409cfcb"
 
       define_method(:install) do
         bin.install "mehshell"
@@ -19,8 +19,8 @@ class Mehshell < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/bromigos-org/mehshell/releases/download/v0.2.7/mehshell_darwin_arm64.tar.gz"
-      sha256 "76bf4eb3c02a005173158ed1d2c77e58f3daf9e6b7f89d4810269c3abcf0f5c5"
+      url "https://github.com/bromigos-org/mehshell/releases/download/v0.2.8/mehshell_darwin_arm64.tar.gz"
+      sha256 "26d7ae59fc0e818cae6da97f9792dbdb50b9b326e68e97fb78cb4ed084108f04"
 
       define_method(:install) do
         bin.install "mehshell"
@@ -31,16 +31,16 @@ class Mehshell < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bromigos-org/mehshell/releases/download/v0.2.7/mehshell_linux_amd64.tar.gz"
-      sha256 "c3b0e6299dae8788f3779742438186e9f1bc7c6f574218feae177e5b467019ed"
+      url "https://github.com/bromigos-org/mehshell/releases/download/v0.2.8/mehshell_linux_amd64.tar.gz"
+      sha256 "1b0702df1023c20781cb14a59091236607453de864241e58f669a4e45ad54f85"
       define_method(:install) do
         bin.install "mehshell"
         doc.install "LICENSE", "LICENSE-UNICODE", "README.md"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bromigos-org/mehshell/releases/download/v0.2.7/mehshell_linux_arm64.tar.gz"
-      sha256 "198e8e9ba2984938a7cdf5f4571e960a74351e0f080b702a57a760decc1838b9"
+      url "https://github.com/bromigos-org/mehshell/releases/download/v0.2.8/mehshell_linux_arm64.tar.gz"
+      sha256 "2f4bac77f205cc54efe1633c62bf676be6133cd691f61861ae3af80e51db308c"
       define_method(:install) do
         bin.install "mehshell"
         doc.install "LICENSE", "LICENSE-UNICODE", "README.md"
